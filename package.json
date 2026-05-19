@@ -1,0 +1,22 @@
+{
+  "name": "money-transfers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.4",
+    "nuxt": "^3.13.0",
+    "vue": "^3.5.0",
+    "vue-chartjs": "^5.3.1"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.12.1",
+    "typescript": "^5.5.0"
+  }
+}

@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+  body { @apply bg-page text-text-dark; }
+}
+
+@layer components {
+  .card {
+    @apply bg-white border border-border/50 rounded-3xl;
+  }
+  .card-shadow {
+    filter: drop-shadow(0px 0.5px 0.75px rgba(0,0,0,0.05));
+  }
+}
